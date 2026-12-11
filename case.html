@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Alexander Dzerakh · Career showcase</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="career.js" defer></script>
+  <script src="watch.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="case">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="index.html">Alexander Dzerakh</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a class="pill quiet" href="index.html">Overview</a>
+        <a class="pill quiet" href="career.html" aria-current="true">Career</a>
+      </nav>
+    </div>
+    <nav class="company-nav shell" aria-label="Career companies"></nav>
+  </header>
+  <main id="main" class="shell case-main"></main>
+  <template id="apple-watch-content">
+    <section class="case-content-section" aria-labelledby="watch-results">
+      <h2 class="section-title" id="watch-results">Launch results</h2>
+      <ul class="case-metrics" role="list">
+        <li><strong class="metric-value">~100K</strong><span>monthly active users</span></li>
+        <li><strong class="metric-value">95%</strong><span>customer satisfaction</span></li>
+      </ul>
+      <p class="case-metric-note">Our analytics team assessed satisfaction using owner surveys, feedback at Customer Days, App Store reviews, and social media sentiment.</p>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="watch-goals">
+      <h2 class="section-title" id="watch-goals">Goals and decisions</h2>
+      <div class="case-decisions">
+        <div>
+          <h3>Make the car easier to live with</h3>
+          <p>I wanted to make Mercedes-Benz more relevant to younger drivers and give EV owners a quick way to check charge and range. The watch app came with the car.</p>
+        </div>
+        <div>
+          <h3>Lead with a native watch experience</h3>
+          <p>I chose native watchOS development so we could use Apple Maps and the compass. At launch, owners could check the car, lock or unlock it, and find their way back to it.</p>
+        </div>
+      </div>
+    </section>
+
+    <div data-watch-walkthrough></div>
+
+    <section class="case-content-section" aria-labelledby="watch-roadmap">
+      <h2 class="section-title" id="watch-roadmap">From Figma concept to global rollout</h2>
+      <ol class="case-roadmap" role="list">
+        <li>
+          <h3>Get the watch onto the roadmap</h3>
+          <p>Our Figma concept put most of the phone app on the watch. HQ was focused on new vehicles. At Customer Days, owners asked to lock their cars from their wrist. I took that request to stakeholders and got their buy-in.</p>
+        </li>
+        <li>
+          <h3>Cut the scope and test it with owners</h3>
+          <p>I used story mapping, interviews, and prototype testing to focus the MVP on quick tasks. To protect the launch, I deferred cabin preconditioning while the SDK team started the work in parallel.</p>
+        </li>
+        <li>
+          <h3>Show the SDK team why GPS had to ship</h3>
+          <p>The first estimate for vehicle coordinates was at least a year. At a Stuttgart workshop, I took the SDK team to a parking lot and showed them the compass prototype on my watch. They found a way to deliver coordinates for launch, and we planned the integration in parallel.</p>
+        </li>
+        <li>
+          <h3>Connect the watch to existing services</h3>
+          <p>I brought remote services, navigation, and SDK teams into design reviews. The SDK team added an API to fetch vehicle data on demand. I chose an iPhone companion app so we could reuse Mercedes me sign-in.</p>
+        </li>
+        <li>
+          <h3>Coordinate the regional rollout</h3>
+          <p>I coordinated the November 2024 launch in Europe and the rollout across North America and Asia-Pacific. I worked with US and China operations on local requirements, including the separate US App Store app.</p>
+        </li>
+        <li>
+          <h3>Bring vehicle queries to Siri</h3>
+          <p>I worked with engineers to make vehicle location and status reusable. We used both in the Siri integration, which began rolling out in July 2025.</p>
+        </li>
+        <li>
+          <h3>Ship preconditioning after launch</h3>
+          <p>Owners asked for climate control at launch. We shipped one-tap cabin preconditioning in Europe by November 2025. I deferred Remote Engine Start from the MVP and began exploring it for the US.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="watch-feedback">
+      <h2 class="section-title" id="watch-feedback">What owners said</h2>
+      <div class="case-quotes">
+        <blockquote>
+          <p>“the absolute best thing is the walking guide back to where your car is parked”</p>
+          <a class="detail-source" href="https://www.reddit.com/r/mercedes_benz/comments/1gpuyaf/apple_watch_mercedes_me_app_now_available_via/">Launch discussion on Reddit</a>
+        </blockquote>
+        <blockquote>
+          <p>“I miss being able to do it directly from my watch, without having to pull out the phone.”</p>
+          <a class="detail-source" href="https://www.reddit.com/r/mercedes_benz/comments/1gocwfs/comment/lwhno9r/">Request for preconditioning on Reddit</a>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="watch-siri">
+      <h2 class="section-title" id="watch-siri">Follow-up launch on Siri</h2>
+      <div class="case-decisions case-gallery siri-examples">
+        <div>
+          <h3>“Where is my Mercedes?”</h3>
+          <p>Siri shows a native response card with the parked car on a map, distance, and estimated walking time. From the card, owners can open Apple Maps or flash the headlights.</p>
+          <a href="assets/siri-find-vehicle.jpeg" target="_blank" rel="noopener" aria-label="Open the Siri vehicle location screenshot at full size">
+            <img src="assets/siri-find-vehicle.jpeg" alt="Siri shows the parked Mercedes on a map, 1.5 km away and a 17-minute walk, with buttons for directions and flashing the lights." width="799" height="1536" loading="lazy">
+          </a>
+        </div>
+        <div>
+          <h3>“How far can I go with my Mercedes?”</h3>
+          <p>Siri shows remaining range and fuel or battery level. I scoped spoken commands to read-only queries people could ask before leaving, like checking whether they needed to charge. Door controls stayed in the app.</p>
+          <a href="assets/siri-check-range.jpeg" target="_blank" rel="noopener" aria-label="Open the Siri range screenshot at full size">
+            <img src="assets/siri-check-range.jpeg" alt="Siri shows 223 km of remaining range and 59% fuel, with a button to find stations." width="1098" height="2112" loading="lazy">
+          </a>
+        </div>
+      </div>
+      <div class="case-sources">
+        <a href="https://www.linkedin.com/posts/alexander-dzerakh_hey-siri-where-is-my-mercedes-mercedes-benz-ugcPost-7356296346707927040-N2Ip/">My Siri launch post</a>
+        <a href="https://apps.apple.com/de/app/mercedes-benz/id1487652920">App Store release notes</a>
+      </div>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="watch-coverage">
+      <h2 class="section-title" id="watch-coverage">Launch announcements</h2>
+      <div class="case-sources">
+        <a href="https://www.linkedin.com/posts/alexander-dzerakh_im-thrilled-to-announce-that-we-dropped-share-7265306313599987712-BvZ6/">My Apple Watch launch post</a>
+        <a href="https://media.mercedes-benz.com/article/a977ff55-385d-42e7-bddf-e6f5b990358f">Mercedes-Benz announcement</a>
+        <a href="https://apps.apple.com/us/app/mercedes-benz-usa-ca/id1397873833?platform=watch">US and Canada release notes</a>
+        <a href="https://www.linkedin.com/posts/alexander-dzerakh_pre-heat-your-mercedes-benz-from-the-apple-activity-7396956503397519362-hyPl/">My preconditioning launch post</a>
+      </div>
+    </section>
+  </template>
+  <template id="google-maps-content">
+    <section class="case-content-section" aria-labelledby="maps-comparison">
+      <h2 class="section-title" id="maps-comparison">Route planning before and after</h2>
+      <div class="case-gallery map-comparison">
+        <figure>
+          <figcaption><strong>Before</strong> · HERE</figcaption>
+          <div class="map-screen map-screen-here">
+            <img src="assets/maps-before-here.jpg" alt="The Mercedes-Benz App with a HERE map, an EV charging stop, and the option to send the route to the car." width="720" height="1280" loading="lazy">
+          </div>
+        </figure>
+        <figure>
+          <figcaption><strong>After</strong> · Google Maps</figcaption>
+          <div class="map-screen map-screen-google">
+            <img src="assets/maps-after-google.jpg" alt="The Mercedes-Benz App with the route and charging stop on Google Maps and the option to send it to the car." width="591" height="1280" loading="lazy">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="maps-roadmap">
+      <h2 class="section-title" id="maps-roadmap">From licensing to mobile launch</h2>
+      <ol class="case-roadmap" role="list">
+        <li>
+          <h3>Business decision</h3>
+          <p>I saw a chance to bring Google Maps to the phone app alongside the work on newer vehicles.</p>
+        </li>
+        <li>
+          <h3>Resolve mobile licensing</h3>
+          <p>The mobile launch took longer than planned while we resolved licensing for the app.</p>
+        </li>
+        <li>
+          <h3>Bring the contract owners together</h3>
+          <p>I worked with Legal, the head-unit team, and Google to cover the mobile SDK and older vehicles that still used HERE in the car. I learned to bring contract owners in during technical discovery.</p>
+        </li>
+        <li>
+          <h3>Delivery decision</h3>
+          <p>I agreed with engineering which navigation features had to move on day one and which could be postponed or dropped. I defined the APIs and map-data acceptance criteria.</p>
+        </li>
+        <li>
+          <h3>What I unblocked</h3>
+          <p>I worked with Google engineers to improve how the app grouped charging-station pins before the rollout.</p>
+        </li>
+        <li>
+          <h3>Ship on mobile first</h3>
+          <p>We rolled out Google Maps in the Mercedes-Benz App in early 2025, ahead of the first CLA deliveries with MB.OS. Owners of older Mercedes-Benz vehicles got the new maps in the app too.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="maps-launch">
+      <h2 class="section-title" id="maps-launch">Launch announcements</h2>
+      <p class="case-summary">Our leadership highlighted the mobile launch internally.</p>
+      <div class="case-sources">
+        <a href="https://lnkd.in/p/duCAkG2Y">My LinkedIn launch post</a>
+        <a href="https://apps.apple.com/pl/app/mercedes-benz/id1487652920?platform=vision#:~:text=Map%20Provider%20Update%20to%20Google%20Maps">App Store release notes</a>
+        <a href="https://media.mercedes-benz.com/en/article/2cbb1f31-888b-4912-b201-793d8eb2bb26">Mercedes-Benz CLA rollout</a>
+      </div>
+    </section>
+  </template>
+  <template id="bluetooth-sdk-content">
+    <section class="case-content-section" aria-labelledby="bluetooth-send-to-car">
+      <h2 class="section-title" id="bluetooth-send-to-car">Send to Car over Bluetooth</h2>
+      <div class="case-gallery case-decisions bluetooth-example">
+        <div>
+          <h3>Share a destination from the phone</h3>
+          <p>Drivers can share a place from Google Maps or Apple Maps through the iPhone Share Sheet. The Mercedes-Benz App sends the destination to the car, and the car’s navigation builds the route.</p>
+          <h3>Send it from a garage</h3>
+          <p>Send to Car can deliver the destination through the backend. In a garage with no internet connection, the app can send it directly to the connected car over Bluetooth.</p>
+        </div>
+        <figure>
+          <a href="assets/send-to-car-bluetooth.jpg" target="_blank" rel="noopener" aria-label="Open the Send to Car screenshot at full size">
+            <img src="assets/send-to-car-bluetooth.jpg" alt="The Mercedes-Benz App asks the driver to confirm sending Alexanderplatz to the selected A-Class." width="1177" height="2560" loading="lazy">
+          </a>
+          <figcaption>Send to Car confirmation in the Mercedes-Benz App</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="bluetooth-teams">
+      <h2 class="section-title" id="bluetooth-teams">Three teams using the SDK</h2>
+      <div class="detail-grid">
+        <div class="detail-panel">
+          <h3>Mercedes-Benz App</h3>
+          <p>My team supported both SDK versions in the same app. For Send to Car, the app loaded the version that matched the connected vehicle.</p>
+        </div>
+        <div class="detail-panel">
+          <h3>Heart-rate app</h3>
+          <p>A separate app read heart-rate data from a smartwatch and relayed it over Bluetooth so the car could display it live.</p>
+        </div>
+        <div class="detail-panel">
+          <h3>Third SDK team</h3>
+          <p>Project details are confidential.</p>
+        </div>
+      </div>
+    </section>
+  </template>
+  <template id="team-leadership-content">
+    <section class="case-content-section" aria-labelledby="team-delivery-heading">
+      <h2 class="section-title" id="team-delivery-heading">How I led delivery</h2>
+      <p class="case-summary">As Product Owner for both teams, I was responsible for what we built and how we delivered it. Team members reported to their line managers. Both teams chose Scrum.</p>
+      <ol class="delivery-cycle" role="list">
+        <li>
+          <h3>Shape the backlog</h3>
+          <p>I managed both backlogs and used story mapping with the teams to break work into releases.</p>
+        </li>
+        <li>
+          <h3>Refine and estimate</h3>
+          <p>We broke down features, wrote stories together, and estimated them in story points.</p>
+        </li>
+        <li>
+          <h3>Plan and run sprints</h3>
+          <p>I prepared and led sprint planning, then joined stand-ups to clarify priorities and help clear blockers.</p>
+        </li>
+        <li>
+          <h3>Hand over feature delivery</h3>
+          <p>I coached the teams to run planning, refinement, and retrospectives. Before going on leave, I gave them a PRD to turn into tasks. We worked through the open product decisions together when I returned.</p>
+        </li>
+      </ol>
+      <p class="case-summary delivery-outcome">As the first team grew more independent, I took on a second. Eventually both teams could take a feature from PRD to launch with minimal input from me.</p>
+    </section>
+  </template>
+  <template id="ev-routing-content">
+    <section class="case-content-section" aria-labelledby="ev-routing-comparison">
+      <h2 class="section-title" id="ev-routing-comparison">EV route planning before and after</h2>
+      <div class="case-gallery map-comparison">
+        <figure>
+          <figcaption><strong>Before</strong> · Route details list</figcaption>
+          <a class="map-screen map-screen-ev-before" href="assets/ev-routing-before.jpg" target="_blank" rel="noopener" aria-label="Open the original EV routing screen at full size">
+            <img src="assets/ev-routing-before.jpg" alt="The old route planner lists charging stations with individual charging times and vertical battery bars." width="591" height="1280" loading="lazy">
+          </a>
+        </figure>
+        <figure>
+          <figcaption><strong>After</strong> · Charging plan by stop</figcaption>
+          <a class="map-screen map-screen-ev-after" href="assets/ev-routing-after.png" target="_blank" rel="noopener" aria-label="Open the redesigned EV routing screen at full size">
+            <img src="assets/ev-routing-after.png" alt="The redesigned route planner shows total charging time and number of stops at the top. Each charging card groups arrival charge, time plugged in, and departure charge." width="670" height="1432" loading="lazy">
+          </a>
+        </figure>
+      </div>
+    </section>
+  </template>
+  <template id="roadmap-tool-content">
+    <section class="case-content-section" aria-labelledby="roadmap-award">
+      <h2 class="section-title" id="roadmap-award">MyStar of the Month</h2>
+      <div class="case-gallery roadmap-award-photo">
+        <figure>
+          <a href="assets/mystar-of-the-month.jpg" target="_blank" rel="noopener" aria-label="Open the original award photo at full size">
+            <img src="assets/mystar-of-the-month.jpg" alt="The MyStar of the Month trophy next to a handwritten note from the Mercedes-Benz App team." width="4284" height="5712" loading="lazy">
+          </a>
+          <figcaption>Mercedes-Benz · April 2025</figcaption>
+        </figure>
+      </div>
+    </section>
+  </template>
+  <template id="electronic-horizon-content">
+    <section class="case-content-section" aria-labelledby="bmw-launch">
+      <h2 class="section-title" id="bmw-launch">BMW launch and production use</h2>
+      <div class="case-sources">
+        <a href="https://www.businesswire.com/news/home/20201214005607/en/Mapbox-Launches-Navigation-SDK-for-Automotive-BMW-Group-Launch-Partner">2020 Automotive Navigation SDK launch</a>
+        <a href="https://www.mapbox.com/blog/see-the-road-ahead-bmws-curve-ahead-view-with-ehorizon">2025 BMW Curve-Ahead View</a>
+      </div>
+    </section>
+  </template>
+  <template id="gamedev-strategy-content">
+    <section class="case-content-section" aria-labelledby="gamedev-results">
+      <h2 class="section-title" id="gamedev-results">Studio feedback</h2>
+      <p class="case-summary">I worked with the Growth team, met with studios, and used what I heard at developer conferences to shape our product priorities.</p>
+    </section>
+  </template>
+  <template id="riderkit-content">
+    <section class="case-content-section" aria-labelledby="riderkit-preview">
+      <h2 class="section-title" id="riderkit-preview">Preview and survey results</h2>
+      <ul class="case-metrics" role="list">
+        <li><strong class="metric-value">Y</strong><span>preview phases*</span></li>
+        <li><strong class="metric-value">Z</strong><span>participants across the preview*</span></li>
+        <li><strong class="metric-value">XX%</strong><span>of survey respondents saw more value in Rider with RiderKit*</span></li>
+      </ul>
+      <p class="case-metric-note">* Exact figures are confidential.</p>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="riderkit-decision">
+      <h2 class="section-title" id="riderkit-decision">Goals and decisions</h2>
+      <div class="case-decisions">
+        <div>
+          <h3>Why I chose a private preview</h3>
+          <p>I wanted to see whether developers would use an agent that could work with both code and the running game. A private preview let me test that on real studio projects before investing in a standalone launch.</p>
+        </div>
+        <div>
+          <h3>What the preview changed</h3>
+          <p>Studios valued live debugging, live coding, and project context. They also asked to bring their own agents and skills.</p>
+          <p>Unity’s in-editor assistant and Epic’s Unreal Assistant preview made a standalone chat a weaker bet. Keeping RiderKit in preview gave me room to use studio feedback to shape the next iteration.</p>
+          <div class="case-sources">
+            <a href="https://unity.com/blog/unity-ai-how-to-get-started">Unity AI</a>
+            <a href="https://forums.unrealengine.com/t/preview-2-unreal-engine-5-9-preview/2852840">Unreal Assistant</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="riderkit-roadmap">
+      <h2 class="section-title" id="riderkit-roadmap">From discovery to a shipped MVP</h2>
+      <ol class="case-roadmap" role="list">
+        <li>
+          <h3>Discovery</h3>
+          <p>I surveyed developers and ran moderated interviews. They walked me through tasks that spanned Rider and Unreal Editor and gave feedback on a prototype.</p>
+        </li>
+        <li>
+          <h3>First demo at Unreal Fest</h3>
+          <p>We showed the first proof of concept. I planned the demo, wrote the booth survey, and set up preview sign-ups.</p>
+        </li>
+        <li>
+          <h3>Scope the MVP</h3>
+          <p>I chose a private preview and scoped the editor chat around Rider’s code intelligence and live debugging.</p>
+        </li>
+        <li>
+          <h3>Ship to the first studios</h3>
+          <p>I shipped the MVP to the first studios and helped teams using custom Unreal builds adapt the plugin to their environments.</p>
+        </li>
+        <li>
+          <h3>Expand in waves</h3>
+          <p>I brought in X studios in the next wave, then invited the wider list and surveyed participants.</p>
+        </li>
+        <li>
+          <h3>Shape the next iteration</h3>
+          <p>I used studio feedback to decide which RiderKit workflows to keep and which to change.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="riderkit-prototype">
+      <h2 class="section-title" id="riderkit-prototype">Prototype walkthrough</h2>
+      <div class="case-gallery">
+        <figure>
+          <a href="assets/riderkit-first-start.png" target="_blank" rel="noopener" aria-label="Open the first-use mockup at full size">
+            <img src="assets/riderkit-first-start.png" alt="RiderKit’s chat panel next to the game scene in Unreal Editor, with Rider connected." width="1919" height="1080" loading="lazy">
+          </a>
+          <figcaption><strong>Start in Unreal Editor.</strong> The chat opens next to the scene and connects to Rider.</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/riderkit-debugging.png" target="_blank" rel="noopener" aria-label="Open the debugging mockup at full size">
+            <img src="assets/riderkit-debugging.png" alt="An agent identifies the C++ pickup handler and reports that it hit a breakpoint while the game was running." width="1919" height="1080" loading="lazy">
+          </a>
+          <figcaption><strong>Investigate a gameplay bug.</strong> The agent uses Rider to find the pickup code, set a breakpoint, and check whether it fires.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="riderkit-feedback">
+      <h2 class="section-title" id="riderkit-feedback">What developers said</h2>
+      <div class="case-quotes">
+        <blockquote>
+          <p>“The in-editor integration is helpful as I don't have to keep switching tabs.”</p>
+        </blockquote>
+        <blockquote>
+          <p>“…it fundamentally changes the way I work.”</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="case-content-section" aria-labelledby="riderkit-talks">
+      <h2 class="section-title" id="riderkit-talks">Conference talks</h2>
+      <div class="riderkit-talks">
+        <div>
+          <a class="riderkit-video-poster" href="https://www.youtube.com/watch?v=tXuShGNYqAw" aria-label="Watch the JetBrains GameDev Day talk on YouTube">
+            <img src="assets/riderkit-gamedev-day.jpg" alt="" width="1280" height="720" loading="lazy">
+            <span aria-hidden="true">▶</span>
+          </a>
+          <template class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/tXuShGNYqAw" title="Agentic Development in Unreal Engine with JetBrains Rider at JetBrains GameDev Day" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </template>
+        </div>
+        <div class="riderkit-talk-links">
+          <div>
+            <h3>JetBrains GameDev Day</h3>
+            <p>Agentic Development in Unreal Engine with JetBrains Rider</p>
+            <a href="https://www.youtube.com/watch?v=tXuShGNYqAw">Watch on YouTube</a>
+          </div>
+          <div>
+            <h3>gamescom dev 2026</h3>
+            <p>Talk + live demos of Rider-assisted Unreal Engine workflows.</p>
+            <a href="https://bizcommunity.gamescom.global/event/gamescom-biz-2026/planning/UGxhbm5pbmdfNDUwMDgyMw==">View the conference session</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </template>
+  <template id="rider-releases-content">
+    <section class="case-release" aria-labelledby="rider-release-heading">
+      <h2 class="section-title" id="rider-release-heading">Two Rider release cycles</h2>
+      <p>I led GameDev planning and go-to-market communication for Rider 2026.2 and 2026.3. I set the release messaging, briefed product marketing, and worked with developer advocates on conference talks and demos.</p>
+      <div class="case-release-links">
+        <a class="detail-source" href="https://blog.jetbrains.com/dotnet/2026/07/22/rider-2026-2-release/">Rider 2026.2 release post</a>
+        <a class="detail-source" href="https://blog.jetbrains.com/dotnet/2026/11/11/rider-2026-3-for-gamedev/">Rider 2026.3 release post</a>
+      </div>
+      <h3 class="case-release-examples">Examples from Rider 2026.3</h3>
+      <div class="case-gallery">
+        <figure>
+          <a href="assets/rider-2026-3-godot.png" target="_blank" rel="noopener" aria-label="Open the Godot debugging screenshot at full size">
+            <img src="assets/rider-2026-3-godot.png" alt="Rider paused at a GDScript breakpoint with completion suggestions open in the debugger." width="1200" height="1200" loading="lazy">
+          </a>
+          <figcaption><strong>Godot debugging.</strong> Code completion while evaluating an expression at a GDScript breakpoint.</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/rider-2026-3-arguments.png" target="_blank" rel="noopener" aria-label="Open the argument presets screenshot at full size">
+            <img src="assets/rider-2026-3-arguments.png" alt="Rider’s command-line argument preset editor with an Unreal Engine launch preset and the import dialog open." width="1300" height="1000" loading="lazy">
+          </a>
+          <figcaption><strong>Launch presets.</strong> Import existing command-line arguments and organize them into reusable presets.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </template>
+  <noscript><p>Enable JavaScript to view this case.</p></noscript>
+</body>
+</html>
